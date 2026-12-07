@@ -6527,11 +6527,45 @@
         "profile_visits": 0,
         "dms": 0
       }
+    },
+    {
+      "id": "post_20261207_212312",
+      "date": "2026-12-07T21:23:12.597605+05:30",
+      "headline": "❓ Is Your Business Missing This Benefit?",
+      "topic": "PMEGP loan: Government gives up to Rs 25 lakh subsidy",
+      "template": "authority_card",
+      "pillar": "business_registration",
+      "category": "loan_subsidy",
+      "virality_scores": {
+        "curiosity": 10,
+        "financial_opportunity": 10,
+        "urgency": 4,
+        "trust": 5,
+        "visual_appeal": 7,
+        "shareability": 8,
+        "engagement_potential": 5,
+        "local_relevance": 6,
+        "lead_generation": 6,
+        "humanization": 7
+      },
+      "overall_virality": 69.7,
+      "reference_similarity": 75,
+      "cta": "🔁 Share With Friends",
+      "use_face": false,
+      "engagement": {
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "comments": 0,
+        "profile_visits": 0,
+        "dms": 0
+      }
     }
   ],
   "summary": {
-    "total_posts": 192,
-    "last_updated": "2026-12-06T19:16:57.250163+05:30",
+    "total_posts": 193,
+    "last_updated": "2026-12-07T21:23:12.597619+05:30",
     "posts_with_engagement": 0
   }
 }
