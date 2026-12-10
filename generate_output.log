@@ -1,76 +1,76 @@
-18:08:35 │ INFO    │ DedupEngine initialized: 387 posts in history, 387 topics tracked
-18:08:35 │ INFO    │ ============================================================
-18:08:35 │ INFO    │   PRISHA ONLINE DOCUMENTATION — Instagram Engine v2.0 Starting
-18:08:35 │ INFO    │ ============================================================
-18:08:35 │ INFO    │ ============================================================
-18:08:35 │ INFO    │   Step 1: Post Strategy
-18:08:35 │ INFO    │ ============================================================
-18:08:35 │ INFO    │ Strategy: breaking_impact | Pillar: compliance_updates | Face: True
-18:08:35 │ INFO    │ ============================================================
-18:08:35 │ INFO    │   Step 2: Trend Research
-18:08:35 │ INFO    │ ============================================================
-18:08:38 │ INFO    │ Found 18 topics from research
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │   Step 3: Topic Selection
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │ Selected: 💰 Government Giving RS 25 LAKH Support — Are You Eligible?
-18:08:38 │ INFO    │ Category: loan_subsidy | Score: 73.2/100
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │   Step 4: Style Analysis
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │ Template: breaking_impact
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │   Step 5: Headline Competition
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │ Winner: ❓ Is Your Business Missing This Benefit?
-18:08:38 │ INFO    │ Scores: {'curiosity': 10, 'brevity': 9, 'emotional_trigger': 5, 'clarity': 7, '_total': 31}
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │   Step 6: Content Creation
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │ English caption: 247 chars
-18:08:38 │ INFO    │ Marathi caption: 203 chars
-18:08:38 │ INFO    │ Hashtags: 12
-18:08:38 │ INFO    │ CTA: 💬 Comment Your Business Type
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │   Step 7: Image Composition
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │ Image saved: /home/runner/work/prisha-instagram-engine/prisha-instagram-engine/images/post_v3_1796839718.png
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │   Step 8: Quality Gate
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │ Virality Score: 69.1%
-18:08:38 │ INFO    │ Reference Similarity: 75%
-18:08:38 │ INFO    │   ✓ curiosity: 10/10
-18:08:38 │ INFO    │   ✓ financial_opportunity: 10/10
-18:08:38 │ INFO    │   ✗ urgency: 4/10
-18:08:38 │ INFO    │   ✗ trust: 5/10
-18:08:38 │ INFO    │   ✗ visual_appeal: 7/10
-18:08:38 │ INFO    │   ✓ shareability: 8/10
-18:08:38 │ INFO    │   ✗ engagement_potential: 5/10
-18:08:38 │ INFO    │   ✗ local_relevance: 5/10
-18:08:38 │ INFO    │   ✗ lead_generation: 6/10
-18:08:38 │ INFO    │   ✗ humanization: 7/10
-18:08:38 │ INFO    │ Humanization: FAIL (9/10)
-18:08:38 │ WARNING │   ⚠ No clear CTA in caption
-18:08:38 │ WARNING │ Virality check failed on: ['urgency', 'trust', 'visual_appeal', 'engagement_potential', 'local_relevance', 'lead_generation', 'humanization']
-18:08:38 │ WARNING │ Attempting regeneration...
-18:08:38 │ WARNING │ Humanization concerns detected — publishing with caution
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │   DRY RUN — Skipping Instagram publish
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │ Dry run complete. Post would be published with:
-18:08:38 │ INFO    │   Headline: ❓ Is Your Business Missing This Benefit?
-18:08:38 │ INFO    │   Caption: ❌ Don't let your business miss this government support.
+19:56:51 │ INFO    │ DedupEngine initialized: 389 posts in history, 389 topics tracked
+19:56:51 │ INFO    │ ============================================================
+19:56:51 │ INFO    │   PRISHA ONLINE DOCUMENTATION — Instagram Engine v2.0 Starting
+19:56:51 │ INFO    │ ============================================================
+19:56:51 │ INFO    │ ============================================================
+19:56:51 │ INFO    │   Step 1: Post Strategy
+19:56:51 │ INFO    │ ============================================================
+19:56:51 │ INFO    │ Strategy: business_growth | Pillar: government_schemes | Face: True
+19:56:51 │ INFO    │ ============================================================
+19:56:51 │ INFO    │   Step 2: Trend Research
+19:56:51 │ INFO    │ ============================================================
+19:56:56 │ INFO    │ Found 18 topics from research
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │   Step 3: Topic Selection
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │ Selected: 💰 Government Giving RS 25 LAKH Support — Are You Eligible?
+19:56:56 │ INFO    │ Category: loan_subsidy | Score: 73.2/100
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │   Step 4: Style Analysis
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │ Template: authority_card
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │   Step 5: Headline Competition
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │ Winner: ❓ Is Your Business Missing This Benefit?
+19:56:56 │ INFO    │ Scores: {'curiosity': 10, 'brevity': 9, 'emotional_trigger': 5, 'clarity': 7, '_total': 31}
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │   Step 6: Content Creation
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │ English caption: 245 chars
+19:56:56 │ INFO    │ Marathi caption: 200 chars
+19:56:56 │ INFO    │ Hashtags: 12
+19:56:56 │ INFO    │ CTA: 📞 Contact Us Today
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │   Step 7: Image Composition
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │ Image saved: /home/runner/work/prisha-instagram-engine/prisha-instagram-engine/images/post_v3_1796932616.png
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │   Step 8: Quality Gate
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │ Virality Score: 69.7%
+19:56:56 │ INFO    │ Reference Similarity: 70%
+19:56:56 │ INFO    │   ✓ curiosity: 10/10
+19:56:56 │ INFO    │   ✓ financial_opportunity: 10/10
+19:56:56 │ INFO    │   ✗ urgency: 4/10
+19:56:56 │ INFO    │   ✗ trust: 5/10
+19:56:56 │ INFO    │   ✗ visual_appeal: 7/10
+19:56:56 │ INFO    │   ✓ shareability: 8/10
+19:56:56 │ INFO    │   ✗ engagement_potential: 5/10
+19:56:56 │ INFO    │   ✗ local_relevance: 6/10
+19:56:56 │ INFO    │   ✗ lead_generation: 6/10
+19:56:56 │ INFO    │   ✗ humanization: 7/10
+19:56:56 │ INFO    │ Humanization: FAIL (9/10)
+19:56:56 │ WARNING │   ⚠ No clear CTA in caption
+19:56:56 │ WARNING │ Virality check failed on: ['urgency', 'trust', 'visual_appeal', 'engagement_potential', 'local_relevance', 'lead_generation', 'humanization']
+19:56:56 │ WARNING │ Attempting regeneration...
+19:56:56 │ WARNING │ Humanization concerns detected — publishing with caution
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │   DRY RUN — Skipping Instagram publish
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │ Dry run complete. Post would be published with:
+19:56:56 │ INFO    │   Headline: ❓ Is Your Business Missing This Benefit?
+19:56:56 │ INFO    │   Caption: 📢 Important funding update for small business owners.
 
-The government is offering financial suppor...
-18:08:38 │ INFO    │ History saved. Total posts: 388
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │   PIPELINE SUMMARY
-18:08:38 │ INFO    │ ============================================================
-18:08:38 │ INFO    │ Date:      2026-12-09
-18:08:38 │ INFO    │ Template:  breaking_impact
-18:08:38 │ INFO    │ Pillar:    compliance_updates
-18:08:38 │ INFO    │ Headline:  ❓ Is Your Business Missing This Benefit?
-18:08:38 │ INFO    │ Virality:  69.1%
-18:08:38 │ INFO    │ Reference: 75%
-18:08:38 │ INFO    │ Success:   True
+The government is offering financial support ...
+19:56:56 │ INFO    │ History saved. Total posts: 390
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │   PIPELINE SUMMARY
+19:56:56 │ INFO    │ ============================================================
+19:56:56 │ INFO    │ Date:      2026-12-11
+19:56:56 │ INFO    │ Template:  authority_card
+19:56:56 │ INFO    │ Pillar:    government_schemes
+19:56:56 │ INFO    │ Headline:  ❓ Is Your Business Missing This Benefit?
+19:56:56 │ INFO    │ Virality:  69.7%
+19:56:56 │ INFO    │ Reference: 70%
+19:56:56 │ INFO    │ Success:   True
