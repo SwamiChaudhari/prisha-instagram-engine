@@ -1,74 +1,74 @@
-19:57:13 │ INFO    │ DedupEngine initialized: 390 posts in history, 390 topics tracked
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   PRISHA ONLINE DOCUMENTATION — Instagram Engine v2.0 Starting
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   Step 1: Post Strategy
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ Strategy: quick_tips | Pillar: loans_subsidies | Face: False
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   Step 2: Trend Research
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ Found 18 topics from research
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   Step 3: Topic Selection
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ Selected: 💰 Government Giving RS 25 LAKH Support — Are You Eligible?
-19:57:13 │ INFO    │ Category: loan_subsidy | Score: 73.2/100
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   Step 4: Style Analysis
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ Template: authority_card
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   Step 5: Headline Competition
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ Winner: ❓ Is Your Business Missing This Benefit?
-19:57:13 │ INFO    │ Scores: {'curiosity': 10, 'brevity': 9, 'emotional_trigger': 5, 'clarity': 7, '_total': 31}
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   Step 6: Content Creation
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ English caption: 241 chars
-19:57:13 │ INFO    │ Marathi caption: 198 chars
-19:57:13 │ INFO    │ Hashtags: 12
-19:57:13 │ INFO    │ CTA: 💬 Tag Someone Who Needs This
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   Step 7: Image Composition
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ Image saved: /home/runner/work/prisha-instagram-engine/prisha-instagram-engine/images/post_v3_1796932633.png
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   Step 8: Quality Gate
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ Virality Score: 69.7%
-19:57:13 │ INFO    │ Reference Similarity: 70%
-19:57:13 │ INFO    │   ✓ curiosity: 10/10
-19:57:13 │ INFO    │   ✓ financial_opportunity: 10/10
-19:57:13 │ INFO    │   ✗ urgency: 4/10
-19:57:13 │ INFO    │   ✗ trust: 5/10
-19:57:13 │ INFO    │   ✗ visual_appeal: 7/10
-19:57:13 │ INFO    │   ✓ shareability: 8/10
-19:57:13 │ INFO    │   ✗ engagement_potential: 5/10
-19:57:13 │ INFO    │   ✗ local_relevance: 6/10
-19:57:13 │ INFO    │   ✗ lead_generation: 6/10
-19:57:13 │ INFO    │   ✗ humanization: 7/10
-19:57:13 │ INFO    │ Humanization: FAIL (9/10)
-19:57:13 │ WARNING │   ⚠ No clear CTA in caption
-19:57:13 │ WARNING │ Virality check failed on: ['urgency', 'trust', 'visual_appeal', 'engagement_potential', 'local_relevance', 'lead_generation', 'humanization']
-19:57:13 │ WARNING │ Attempting regeneration...
-19:57:13 │ WARNING │ Humanization concerns detected — publishing with caution
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │   Step 9: Publishing to Instagram
-19:57:13 │ INFO    │ ============================================================
-19:57:13 │ INFO    │ Using image URL override: https://raw.githubusercontent.com/SwamiChaudhari/prisha-instagram-engine/main/images/post_v3_1796932616.png
-19:57:13 │ ERROR   │ Publish failed: Image file not found: https://raw.githubusercontent.com/SwamiChaudhari/prisha-instagram-engine/main/images/post_v3_1796932616.png
-19:57:14 │ INFO    │ History saved. Total posts: 391
-19:57:14 │ INFO    │ ============================================================
-19:57:14 │ INFO    │   PIPELINE SUMMARY
-19:57:14 │ INFO    │ ============================================================
-19:57:14 │ INFO    │ Date:      2026-12-11
-19:57:14 │ INFO    │ Template:  authority_card
-19:57:14 │ INFO    │ Pillar:    loans_subsidies
-19:57:14 │ INFO    │ Headline:  ❓ Is Your Business Missing This Benefit?
-19:57:14 │ INFO    │ Virality:  69.7%
-19:57:14 │ INFO    │ Reference: 70%
-19:57:14 │ INFO    │ Success:   False
-19:57:14 │ INFO    │ Error:     Image file not found: https://raw.githubusercontent.com/SwamiChaudhari/prisha-instagram-engine/main/images/post_v3_1796932616.png
+21:08:41 │ INFO    │ DedupEngine initialized: 392 posts in history, 392 topics tracked
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │   PRISHA ONLINE DOCUMENTATION — Instagram Engine v2.0 Starting
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │   Step 1: Post Strategy
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │ Strategy: social_proof | Pillar: myth_vs_reality | Face: True
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │   Step 2: Trend Research
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │ Found 18 topics from research
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │   Step 3: Topic Selection
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │ Selected: 💰 Government Giving RS 25 LAKH Support — Are You Eligible?
+21:08:41 │ INFO    │ Category: loan_subsidy | Score: 73.2/100
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │   Step 4: Style Analysis
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │ Template: social_proof
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │   Step 5: Headline Competition
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │ Winner: ❓ Is Your Business Missing This Benefit?
+21:08:41 │ INFO    │ Scores: {'curiosity': 10, 'brevity': 9, 'emotional_trigger': 5, 'clarity': 7, '_total': 31}
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │   Step 6: Content Creation
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │ English caption: 235 chars
+21:08:41 │ INFO    │ Marathi caption: 210 chars
+21:08:41 │ INFO    │ Hashtags: 12
+21:08:41 │ INFO    │ CTA: 🔗 Link In Bio
+21:08:41 │ INFO    │ ============================================================
+21:08:41 │ INFO    │   Step 7: Image Composition
+21:08:41 │ INFO    │ ============================================================
+21:08:42 │ INFO    │ Image saved: /home/runner/work/prisha-instagram-engine/prisha-instagram-engine/images/post_v3_1797023322.png
+21:08:42 │ INFO    │ ============================================================
+21:08:42 │ INFO    │   Step 8: Quality Gate
+21:08:42 │ INFO    │ ============================================================
+21:08:42 │ INFO    │ Virality Score: 69.1%
+21:08:42 │ INFO    │ Reference Similarity: 70%
+21:08:42 │ INFO    │   ✓ curiosity: 10/10
+21:08:42 │ INFO    │   ✓ financial_opportunity: 10/10
+21:08:42 │ INFO    │   ✗ urgency: 4/10
+21:08:42 │ INFO    │   ✗ trust: 5/10
+21:08:42 │ INFO    │   ✗ visual_appeal: 7/10
+21:08:42 │ INFO    │   ✓ shareability: 8/10
+21:08:42 │ INFO    │   ✗ engagement_potential: 5/10
+21:08:42 │ INFO    │   ✗ local_relevance: 5/10
+21:08:42 │ INFO    │   ✗ lead_generation: 6/10
+21:08:42 │ INFO    │   ✗ humanization: 7/10
+21:08:42 │ INFO    │ Humanization: FAIL (9/10)
+21:08:42 │ WARNING │   ⚠ No clear CTA in caption
+21:08:42 │ WARNING │ Virality check failed on: ['urgency', 'trust', 'visual_appeal', 'engagement_potential', 'local_relevance', 'lead_generation', 'humanization']
+21:08:42 │ WARNING │ Attempting regeneration...
+21:08:42 │ WARNING │ Humanization concerns detected — publishing with caution
+21:08:42 │ INFO    │ ============================================================
+21:08:42 │ INFO    │   Step 9: Publishing to Instagram
+21:08:42 │ INFO    │ ============================================================
+21:08:42 │ INFO    │ Using image URL override: https://raw.githubusercontent.com/SwamiChaudhari/prisha-instagram-engine/main/images/post_v3_1797023304.png
+21:08:42 │ ERROR   │ Publish failed: Image file not found: https://raw.githubusercontent.com/SwamiChaudhari/prisha-instagram-engine/main/images/post_v3_1797023304.png
+21:08:42 │ INFO    │ History saved. Total posts: 393
+21:08:42 │ INFO    │ ============================================================
+21:08:42 │ INFO    │   PIPELINE SUMMARY
+21:08:42 │ INFO    │ ============================================================
+21:08:42 │ INFO    │ Date:      2026-12-12
+21:08:42 │ INFO    │ Template:  social_proof
+21:08:42 │ INFO    │ Pillar:    myth_vs_reality
+21:08:42 │ INFO    │ Headline:  ❓ Is Your Business Missing This Benefit?
+21:08:42 │ INFO    │ Virality:  69.1%
+21:08:42 │ INFO    │ Reference: 70%
+21:08:42 │ INFO    │ Success:   False
+21:08:42 │ INFO    │ Error:     Image file not found: https://raw.githubusercontent.com/SwamiChaudhari/prisha-instagram-engine/main/images/post_v3_1797023304.png
