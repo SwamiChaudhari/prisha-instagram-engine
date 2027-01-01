@@ -7377,11 +7377,45 @@
         "profile_visits": 0,
         "dms": 0
       }
+    },
+    {
+      "id": "post_20270101_183055",
+      "date": "2027-01-01T18:30:55.509224+05:30",
+      "headline": "❓ Is Your Business Missing This Benefit?",
+      "topic": "New financial year scheme announcements",
+      "template": "authority_card",
+      "pillar": "loans_subsidies",
+      "category": "government_schemes",
+      "virality_scores": {
+        "curiosity": 10,
+        "financial_opportunity": 5,
+        "urgency": 4,
+        "trust": 5,
+        "visual_appeal": 7,
+        "shareability": 8,
+        "engagement_potential": 5,
+        "local_relevance": 6,
+        "lead_generation": 6,
+        "humanization": 7
+      },
+      "overall_virality": 63.5,
+      "reference_similarity": 75,
+      "cta": "💬 Comment 'HELP'",
+      "use_face": false,
+      "engagement": {
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "comments": 0,
+        "profile_visits": 0,
+        "dms": 0
+      }
     }
   ],
   "summary": {
-    "total_posts": 217,
-    "last_updated": "2026-12-31T18:03:58.093385+05:30",
+    "total_posts": 218,
+    "last_updated": "2027-01-01T18:30:55.509237+05:30",
     "posts_with_engagement": 0
   }
 }
