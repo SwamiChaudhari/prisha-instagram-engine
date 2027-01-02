@@ -7411,11 +7411,45 @@
         "profile_visits": 0,
         "dms": 0
       }
+    },
+    {
+      "id": "post_20270102_170914",
+      "date": "2027-01-02T17:09:14.237495+05:30",
+      "headline": "❓ Is Your Business Missing This Benefit?",
+      "topic": "GST annual return deadline reminder",
+      "template": "breaking_impact",
+      "pillar": "business_registration",
+      "category": "compliance",
+      "virality_scores": {
+        "curiosity": 10,
+        "financial_opportunity": 4,
+        "urgency": 4,
+        "trust": 5,
+        "visual_appeal": 7,
+        "shareability": 6,
+        "engagement_potential": 7,
+        "local_relevance": 6,
+        "lead_generation": 5,
+        "humanization": 7
+      },
+      "overall_virality": 61.0,
+      "reference_similarity": 75,
+      "cta": "💬 Comment 'GUIDE'",
+      "use_face": false,
+      "engagement": {
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "comments": 0,
+        "profile_visits": 0,
+        "dms": 0
+      }
     }
   ],
   "summary": {
-    "total_posts": 218,
-    "last_updated": "2027-01-01T18:30:55.509237+05:30",
+    "total_posts": 219,
+    "last_updated": "2027-01-02T17:09:14.237505+05:30",
     "posts_with_engagement": 0
   }
 }
